@@ -2,6 +2,8 @@
 
 Dashboard em React para demonstrar um fluxo completo de Media Analytics: leitura de performance de campanhas, KPIs, validacao de tags/pixels, teste A/B, tendencia preditiva, SQL e automacao de relatorios.
 
+![Dashboard do projeto](docs/dashboard-screenshot.png)
+
 ## Stack
 
 - React + Vite
